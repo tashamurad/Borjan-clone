@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Men Footwear</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Playfair Display', serif;
+}
+
+/* BODY */
+body{
+background:#fff;
+overflow-x:hidden;
+}
+
+/* TOP BAR */
+.topbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px;
+background:#d9d9d9;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 25px;
+z-index:1000;
+}
+
+/* LOGO */
+.logo img{
+height:100px;
+width:auto;
+object-fit:contain;
+display:block;
+}
+
+/* RIGHT SIDE */
+.right-section{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+/* SEARCH BOX */
+.search-box{
+display:flex;
+align-items:center;
+background:#fff;
+padding:6px 12px;
+border-radius:30px;
+width:220px;
+max-width:100%;
+}
+
+.search-box input{
+border:none;
+outline:none;
+flex:1;
+font-size:14px;
+background:transparent;
+min-width:0;
+}
+
+.search-box i{
+font-size:14px;
+color:#555;
+margin-left:6px;
+}
+
+/* CART */
+.cart{
+font-size:22px;
+cursor:pointer;
+}
+
+/* HEADING */
+.heading{
+margin-top:110px;
+text-align:center;
+font-size:50px;
+font-weight:700;
+padding:0 15px;
+}
+
+/* PRODUCTS GRID */
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:50px;
+}
+
+/* CARD */
+.card{
+background:#fff;
+border-radius:15px;
+padding:10px;
+text-align:center;
+cursor:pointer;
+overflow:hidden;
+transition:0.3s ease;
+}
+
+.card img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s ease;
+display:block;
+}
+
+/* HOVER */
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card p{
+margin-top:10px;
+font-size:18px;
+}
+
+.price{
+font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+background:#fff;
+padding:40px 20px;
+border-top:1px solid #ddd;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.footer-title{
+font-weight:bold;
+margin-bottom:10px;
+font-size:20px;
+}
+
+/* ========================= */
+/* TABLET RESPONSIVE */
+/* ========================= */
+
+@media(max-width:992px){
+
+.products{
+grid-template-columns:repeat(2,1fr);
+padding:35px;
+gap:25px;
+}
+
+.heading{
+font-size:42px;
+}
+
+.card img{
+height:260px;
+}
+
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.topbar{
+height:auto;
+padding:12px 15px;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.logo{
+width:100%;
+display:flex;
+justify-content:center;
+}
+
+.logo img{
+height:45px;
+}
+
+.right-section{
+width:100%;
+justify-content:center;
+flex-wrap:nowrap;
+}
+
+.search-box{
+width:100%;
+max-width:280px;
+}
+
+.cart{
+font-size:20px;
+}
+
+.heading{
+margin-top:140px;
+font-size:34px;
+}
+
+.products{
+grid-template-columns:1fr;
+padding:20px;
+gap:20px;
+}
+
+.card img{
+height:260px;
+}
+
+.card p{
+font-size:17px;
+}
+
+footer{
+text-align:center;
+}
+
+}
+
+/* ========================= */
+/* EXTRA SMALL DEVICES */
+/* ========================= */
+
+@media(max-width:480px){
+
+.heading{
+font-size:28px;
+}
+
+.search-box{
+max-width:220px;
+padding:5px 10px;
+}
+
+.search-box input{
+font-size:13px;
+}
+
+.card img{
+height:230px;
+}
+
+.products{
+padding:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+<div class="logo">
+<img src="images/borjan-logo.png">
+</div>
+
+<div class="right-section">
+
+<div class="search-box">
+<input type="text" placeholder="Search...">
+<i class="fa fa-search"></i>
+</div>
+
+<div class="cart">
+<i class="fa fa-shopping-bag"></i>
+</div>
+
+</div>
+
+</div>
+
+<!-- HEADING -->
+<div class="heading">
+MEN FOOTWEAR
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/O00KZ0006-GREY.png?v=1757098789">
+<p>Running Sneakers</p>
+<p class="price">Rs 4,999</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpFLL0l-vOWhXrJlFnHltrMu0khHz7pHLL7g&s">
+<p>Casual Shoes</p>
+<p class="price">Rs 3,499</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/1_8a38b182-3041-4773-9c17-a85ed9b1fbc4.jpg?v=1760521974">
+<p>Formal Leather</p>
+<p class="price">Rs 5,999</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthbQOjXInJ4Ao995UsoIrFFkA0A802H_G7Q&s">
+<p>Sports Trainers</p>
+<p class="price">Rs 4,200</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/2_fb99dc99-438e-4b7a-a701-ef4eb2cd3241.jpg?v=1764589220&width=533">
+<p>Street Sneakers</p>
+<p class="price">Rs 3,999</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReiYM3JDiqTL4XddjqWCuW-AmpZTm1rhyVqg&s">
+<p>Slip-On Shoes</p>
+<p class="price">Rs 2,999</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/41z2L5XlK6L._AC_SY300_.jpg">
+<p>Classic Loafers</p>
+<p class="price">Rs 4,750</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRImb_LyjG95aX6Ban4FVYLcrJKT3Rf4kWyIA&s">
+<p>Classic Shoes</p>
+<p class="price">Rs 3,299</p>
+</div>
+
+<div class="card">
+<img src="https://www.buyon.pk/image/cache/data/members/sostannery/customdesignleathermenshoesformalfootwear-1635506629-386x386.jpg">
+<p>High Top Sneakers</p>
+<p class="price">Rs 5,200</p>
+</div>
+
+<div class="card">
+<img src="https://ae01.alicdn.com/kf/S96307c345eda41a4b87206d9d7f4374eQ.jpg">
+<p>Running Pro</p>
+<p class="price">Rs 4,600</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXqvIbPXauPvDjh-X7tmvC85w9LyDShcsT_g&s">
+<p>Casual Walkers</p>
+<p class="price">Rs 3,200</p>
+</div>
+
+<div class="card">
+<img src="https://ae01.alicdn.com/kf/S88201fc6efb44c16accd6e85eed474e6Z.jpg">
+<p>Leather Boots</p>
+<p class="price">Rs 6,500</p>
+</div>
+
+<div class="card">
+<img src="https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/g/26/61c8b25a-e245-4149-bed0-74046ee0a6d9.jpg">
+<p>Office Shoes</p>
+<p class="price">Rs 5,000</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMpaBlOsTjR6dsuD5Xbs4pACMHwIVLvz5flg&s">
+<p>Casual Chappal</p>
+<p class="price">Rs 4,900</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv3LaXBXfWBDllF1lU-OCZlcYaWRhWPreWgw&s">
+<p>Lightweight Chappal</p>
+<p class="price">Rs 3,800</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/4_9acf19bb-6c1a-4eb2-89de-c5e226f6632c.png?v=1757097763&width=1445">
+<p>Canvas Men Chappal</p>
+<p class="price">Rs 2,700</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/1_04c00f8a-53bf-4d2d-9c4d-669965227da8.png?v=1774345988&width=533">
+<p>Fashion Chappal</p>
+<p class="price">Rs 4,300</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/2_eaf6e361-88de-4de0-98dd-7d03002b2549.png?v=1776142920&width=533">
+<p>Black Premium Kherri</p>
+<p class="price">Rs 3,600</p>
+</div>
+
+<div class="card">
+<img src="https://static-01.daraz.pk/p/a2826a82367c799c45a17bbd75b67c23.jpg">
+<p>Casual Footwear</p>
+<p class="price">Rs 4,150</p>
+</div>
+
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/2337/7003/products/127db7f628da963f6adc728e00b94a42.jpg?v=1710397061&width=300">
+<p>Premium Leather</p>
+<p class="price">Rs 6,200</p>
+</div>
+
+<div class="card">
+<img src="https://servis.pk/cdn/shop/files/m-sr-0300125-d-brown_ai.jpg?v=1771907404">
+<p>Comfort Walk</p>
+<p class="price">Rs 3,350</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgfMT69vqSEKntOrhUN9MPCAgw9V12SQN9pA&s">
+<p>Modern Sneakers</p>
+<p class="price">Rs 4,700</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsv-bggZLDsoFPby3P9lf9cf44Iws-LBsBcA&s">
+<p>Daily Wear Chappal</p>
+<p class="price">Rs 3,100</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBXhwH3Ze9NLoc9fu7zOeK6tXalPRRKwlnMw&s">
+<p>Urban Style</p>
+<p class="price">Rs 4,250</p>
+</div>
+
+<div class="card">
+<img src="https://static-01.daraz.pk/p/968dfdcb80c7daaf4229f5a3d656613d.jpg">
+<p>Soft Slippers</p>
+<p class="price">Rs 4,850</p>
+</div>
+
+<div class="card">
+<img src="https://servis.pk/cdn/shop/files/M-SR-0400115_BLACK_ai.jpg?v=1773034362&width=533">
+<p>Soft Sole Shoes</p>
+<p class="price">Rs 3,400</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580894894513-541e068a3e2b">
+<p>Casual Chappal</p>
+<p class="price">Rs 4,450</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCNw5feHZfP6INTMOldgBQrtSQgm2QdqAnjw&s">
+<p>Elegant Formal</p>
+<p class="price">Rs 5,800</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/2_c7d848ab-e323-4089-a2bb-e89820dfe6a8.png?v=1774348373&width=533">
+<p>Classic Black Chappal</p>
+<p class="price">Rs 5,200</p>
+</div>
+
+<div class="card">
+<img src="https://static-01.daraz.pk/p/0697d52b86586ed793402851c8cd173a.jpg">
+<p>Everyday Sneakers</p>
+<p class="price">Rs 3,750</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/1_0f049aa2-5702-4742-95a2-4a956b32acf4.jpg?v=1774515202&width=533">
+<p>Flex Kherri</p>
+<p class="price">Rs 4,100</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/2_717e5f34-9eab-4128-b619-066f2fa1518e.png?v=1777105961&width=533">
+<p>Grip Sole Chappal</p>
+<p class="price">Rs 4,300</p>
+</div>
+
+<div class="card">
+<img src="https://www.borjan.com.pk/cdn/shop/files/2_b8c04dda-53db-4b8d-b808-4b4a8d4b7d7e.jpg?v=1774346139&width=533">
+<p>Casual Slippers</p>
+<p class="price">Rs 4,950</p>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<div class="footer-title">Can we help you?</div>
+<p>Email: customercare@borjan.com</p>
+<p>Contact: +92 300 0000000</p>
+</div>
+
+<div>
+<div class="footer-title">Categories</div>
+<p>Men</p>
+<p>Women</p>
+<p>Kids</p>
+</div>
+
+<div>
+<div class="footer-title">Information</div>
+<p>About Us</p>
+<p>Shipping</p>
+<p>Returns</p>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>

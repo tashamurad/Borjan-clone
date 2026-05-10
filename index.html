@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clive Style Website</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family: 'Playfair Display', serif;
+}
+
+/* TOP BAR */
+.topbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px;
+background:#d9d9d9;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 20px;
+z-index:1000;
+}
+
+.logo img{
+height:100px;
+width:auto;
+object-fit:contain;
+}
+
+/* MENU */
+.menu{
+display:flex;
+gap:20px;
+}
+
+.menu a{
+text-decoration:none;
+color:black;
+font-family:'playfair display';
+font-size:20px;
+cursor:pointer;
+}
+
+/* SEARCH */
+.search-box{
+display:flex;
+align-items:center;
+gap:8px;
+background:white;
+padding:5px 10px;
+border-radius:20px;
+}
+
+.search-box input{
+border:none;
+outline:none;
+}
+
+/* CART */
+.cart{
+font-size:20px;
+cursor:pointer;
+}
+
+/* SCROLL SECTIONS */
+section{
+height:100vh;
+width:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+scroll-snap-align:start;
+}
+
+/* VIDEO HERO */
+.video-section video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay-logo{
+position:absolute;
+top:70%;
+left:30%;
+transform:translate(-50%,-50%);
+z-index:2;
+}
+
+.overlay-logo img{
+width:2000px;
+max-width:90%;
+opacity:0.95;
+}
+
+/* CATEGORY IMAGE SECTIONS */
+.card{
+width:100%;
+height:100%;
+position:relative;
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+.card-text{
+position:absolute;
+top:50%;
+left:10%;
+right:50%;
+transform:translateY(-50%);
+font-size:170px;
+font-weight:bold;
+color:black;
+text-transform:uppercase;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:white;
+padding:40px 20px;
+color:black;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.footer-title{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.social i{
+margin-right:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+/* SCROLL SNAP */
+html{
+scroll-snap-type:y mandatory;
+}
+
+@media(max-width:768px){
+
+.menu{
+display:none;
+}
+
+.card-text{
+font-size:60px;
+left:5%;
+right:auto;
+}
+
+.logo img{
+height:40px;
+}
+
+.overlay-logo img{
+width:220px;
+}
+
+.search-box{
+display:none;
+}
+
+.topbar{
+padding:0 10px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<div class="logo">
+<img src="images/borjan-logo.png">
+</div>
+
+<div class="menu">
+<a href="men.html">Men</a>
+<a href="women.html">Women</a>
+<a href="kids.html">Kids</a>
+<a href="sales.html">Sales</a>
+</div>
+
+<div class="search-box">
+<input type="text" placeholder="Search...">
+<i class="fa fa-search"></i>
+</div>
+
+<div class="cart">
+<i class="fa fa-shopping-bag"></i>
+</div>
+</div>
+
+<!-- HERO VIDEO -->
+<section class="video-section">
+<div class="overlay-logo">
+<img src="images/borjan-logo.png">
+</div>
+<video autoplay muted loop playsinline>
+<source src="https://www.pexels.com/download/video/36200639/">
+</video>
+</section>
+
+<!-- MEN -->
+<a href="men.html">
+<section class="card"> 
+<img src="https://instagram.flhe4-1.fna.fbcdn.net/v/t51.82787-15/553244029_17872064742429623_5387086150282930426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ig_cache_key=MzcyODg5MzAxNzE4OTMyODc1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuOTYwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=djN24__I9R0Q7kNvwH3dUZV&_nc_oc=AdpX337VzIUEqLibZDe9JlivXAIa7nrj56rq6YjNFhUM3N5TNMlYB7vYhTpYU6A4nB-sK1nTNO7XV3_At5IlxZsp&_nc_ad=z-m&_nc_cid=1065&_nc_zt=23&_nc_ht=instagram.flhe4-1.fna&_nc_gid=1zR_r4aSpRfEnHDgDME08g&_nc_ss=7a22e&oh=00_Af6QZq-_pylOKSvXUYSM7XSyrUAXUogadcnZnyHk_z68Fw&oe=69FF2DD4">
+<div class="card-text">MEN</div>
+</section>
+</a>
+<!-- WOMEN -->
+<a href="women.html">
+<section class="card">
+<img src="https://sowears.net/cdn/shop/files/sabir-1314_600x.jpg?v=1759816086">
+<div class="card-text">WOMEN</div>
+</section>
+</a>
+<!-- KIDS -->
+<a href="kids.html">
+<section class="card">
+<img src="https://i.pinimg.com/736x/17/3c/d4/173cd454be9a6e4c083eae82137ae233.jpg">
+<div class="card-text">KIDS</div>
+</section>
+</a>
+<!-- SALES -->
+<a href="sales.html">
+<section class="card">
+<img src="https://media.istockphoto.com/id/1316031729/photo/group-of-best-friends-are-having-fun-while-walking-by-city-street.jpg?s=1024x1024&w=is&k=20&c=u7Cz17oveqQGYZRj-4_RTRUUyu5UreDUDo36ZeEAGok=">
+<div class="card-text">SALES</div>
+</section>
+</a>
+<!-- FOOTER -->
+<footer>
+<div class="footer-grid">
+
+<div>
+<div class="footer-title">Can we help you?</div>
+<p style="color:grey;">Send Email</p>
+<p>customercare@borjan.com</p>
+<p>Contact: +92 300 0000000</p>
+<p>Mon - Sat: 8 AM to 9 PM</p>
+</div>
+
+<div>
+<div class="footer-title">Follow Us</div>
+<div class="social">
+<i class="fab fa-whatsapp"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-tiktok"></i>
+<i class="fab fa-snapchat"></i>
+</div>
+</div>
+
+<div>
+<div class="footer-title">Categories</div>
+<p style="color:grey;">Men</p>
+<p style="color:grey;">Women</p>
+<p style="color:grey;">Kids</p>
+<p style="color:grey;">Sales</p>
+</div>
+
+<div>
+<div class="footer-title">Information</div>
+<p>About Us</p>
+<p>Contact Us</p>
+<p>Return & Exchange</p>
+<p>Shipping Info</p>
+<p>Privacy Policy</p>
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>

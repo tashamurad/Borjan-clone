@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Women Footwear</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Playfair Display', serif;
+}
+
+body{
+background:#fff;
+overflow-x:hidden;
+}
+
+/* ========================= */
+/* TOPBAR */
+/* ========================= */
+
+.topbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px;
+background:#d9d9d9;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 30px;
+z-index:1000;
+}
+
+/* LOGO */
+
+.logo img{
+height:100px;
+width:auto;
+object-fit:contain;
+display:block;
+}
+
+/* RIGHT SECTION */
+
+.right-section{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+/* SEARCH */
+
+.search-box{
+display:flex;
+align-items:center;
+background:#fff;
+padding:6px 12px;
+border-radius:25px;
+width:220px;
+max-width:100%;
+}
+
+.search-box input{
+border:none;
+outline:none;
+background:transparent;
+flex:1;
+font-size:14px;
+min-width:0;
+}
+
+.search-box i{
+font-size:14px;
+color:#555;
+margin-left:5px;
+}
+
+/* CART */
+
+.cart{
+font-size:22px;
+cursor:pointer;
+}
+
+/* ========================= */
+/* HEADING */
+/* ========================= */
+
+.heading{
+margin-top:110px;
+text-align:center;
+font-size:50px;
+font-weight:700;
+padding:0 15px;
+}
+
+/* ========================= */
+/* PRODUCTS */
+/* ========================= */
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:50px;
+}
+
+/* CARD */
+
+.card{
+background:#fff;
+padding:10px;
+border-radius:15px;
+text-align:center;
+cursor:pointer;
+overflow:hidden;
+transition:0.3s ease;
+}
+
+.card img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s ease;
+display:block;
+}
+
+/* HOVER */
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card p{
+margin-top:10px;
+font-size:18px;
+}
+
+.price{
+font-weight:bold;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+background:#fff;
+padding:40px 20px;
+border-top:1px solid #ddd;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.footer-title{
+font-weight:bold;
+margin-bottom:10px;
+font-size:20px;
+}
+
+/* ========================= */
+/* TABLET RESPONSIVE */
+/* ========================= */
+
+@media(max-width:992px){
+
+.products{
+grid-template-columns:repeat(2,1fr);
+padding:35px;
+gap:25px;
+}
+
+.heading{
+font-size:42px;
+}
+
+.card img{
+height:260px;
+}
+
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.topbar{
+height:auto;
+padding:12px 15px;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.logo{
+width:100%;
+display:flex;
+justify-content:center;
+}
+
+.logo img{
+height:45px;
+}
+
+.right-section{
+width:100%;
+justify-content:center;
+}
+
+.search-box{
+width:100%;
+max-width:280px;
+}
+
+.cart{
+font-size:20px;
+}
+
+.heading{
+margin-top:140px;
+font-size:34px;
+}
+
+.products{
+grid-template-columns:1fr;
+padding:20px;
+gap:20px;
+}
+
+.card img{
+height:260px;
+}
+
+.card p{
+font-size:17px;
+}
+
+footer{
+text-align:center;
+}
+
+}
+
+/* ========================= */
+/* EXTRA SMALL DEVICES */
+/* ========================= */
+
+@media(max-width:480px){
+
+.heading{
+font-size:28px;
+}
+
+.search-box{
+max-width:220px;
+padding:5px 10px;
+}
+
+.search-box input{
+font-size:13px;
+}
+
+.card img{
+height:230px;
+}
+
+.products{
+padding:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+
+<div class="topbar">
+
+<div class="logo">
+<img src="images/borjan-logo.png">
+</div>
+
+<div class="right-section">
+
+<div class="search-box">
+<input type="text" placeholder="Search...">
+<i class="fa fa-search"></i>
+</div>
+
+<div class="cart">
+<i class="fa fa-shopping-bag"></i>
+</div>
+
+</div>
+
+</div>
+
+<!-- HEADING -->
+
+<div class="heading">
+WOMEN FOOTWEAR
+</div>
+
+<!-- PRODUCTS -->
+
+<div class="products">
+
+<div class="card">
+<img src="https://assets.myntassets.com/w_200,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2025/JANUARY/27/EYsL5P1B_0ef77e412def4e04876ab6ee2869a282.jpg">
+<p>Women Running Sneakers</p>
+<p class="price">Rs 5,499</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfb_Y3xdgVY_JmtuL1GwPugNW75DvSnQtDBw&s">
+<p>Women Casual Flats</p>
+<p class="price">Rs 3,899</p>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/bd/85/4d/bd854dca1ccdc46bf11a3a2e099a9f83.jpg">
+<p>Elegant Women Heels</p>
+<p class="price">Rs 6,499</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM4RrhUDWgbEqk017eby8a1JzE8v8IdCEYrA&s">
+<p>Women Block Heels</p>
+<p class="price">Rs 4,850</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPruM07Cdnwk5yu_7duwqRQvG10DbR57_-IQ&s">
+<p>Style Footwear</p>
+<p class="price">Rs 4,299</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcuBsq00ix2xy3sTTi5sufcLfMAIl5fFe7Bw&s">
+<p>Women Slip-On Flats</p>
+<p class="price">Rs 3,499</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1QPLTLV5E3TetQ-IoHgh1fsWdQOXlhA6cQ&s">
+<p>Classic Women Loafers</p>
+<p class="price">Rs 5,250</p>
+</div>
+
+<div class="card">
+<img src="https://kxadmin.metroshoes.com/product/31-808/660/31-808LA21.jpg">
+<p>Women Comfort Shoes</p>
+<p class="price">Rs 3,750</p>
+</div>
+
+<div class="card">
+<img src="https://rukminim2.flixcart.com/image/480/640/xif0q/sandal/a/m/r/-original-imaghxfkc8mgbzgk.jpeg?q=90">
+<p>High Heel Sneakers</p>
+<p class="price">Rs 5,950</p>
+</div>
+
+<div class="card">
+<img src="https://bechlo.pk/cdn/shop/files/ky3mKctK1J.jpg?v=1776168709&width=1214">
+<p>Women Pro Slipper</p>
+<p class="price">Rs 5,100</p>
+</div>
+
+<div class="card">
+<img src="https://kxadmin.metroshoes.com/product/32-1136/550/32-1136M11.jpg">
+<p>Daily Walk Flats</p>
+<p class="price">Rs 3,650</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe4vN378-pD1IHarOyhZI8U2nHulWX5PKALg&s">
+<p>Women Leather Boots</p>
+<p class="price">Rs 7,200</p>
+</div>
+
+<div class="card">
+<img src="https://kxadmin.metroshoes.com/product/34-389/550/34-389M11.jpg">
+<p>Office Wear Heels</p>
+<p class="price">Rs 5,650</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_5HfDXbdzJjVdWYTIQiHMLdx2iPBA7tjcDA&s">
+<p>Casual Women Sandals</p>
+<p class="price">Rs 4,250</p>
+</div>
+
+<div class="card">
+<img src="https://metrocollectionshoes.com/cdn/shop/files/280_9fe88623-7268-49f2-94ef-262ef867c7e3.jpg?v=1772804974&width=600">
+<p>Lightweight Sandals</p>
+<p class="price">Rs 4,100</p>
+</div>
+
+<div class="card">
+<img src="https://5.imimg.com/data5/SELLER/Default/2023/2/DS/BC/ZA/52671870/51kcqk4zxcl-ul1500-.jpg">
+<p>Canvas Women Flats</p>
+<p class="price">Rs 3,150</p>
+</div>
+
+<div class="card">
+<img src="https://www.metroshoes.com.pk/cdn/shop/files/Banner_390x457_2_jpg.jpg?v=1772090034&width=750">
+<p>Fashion Women Sandals</p>
+<p class="price">Rs 4,950</p>
+</div>
+
+<div class="card">
+<img src="https://metrocollectionshoes.com/cdn/shop/files/95_81700d23-a128-437b-8fed-d7b62bcc3a4d.jpg?v=1769247139&width=600">
+<p>Premium Black Heels</p>
+<p class="price">Rs 4,450</p>
+</div>
+
+<div class="card">
+<img src="https://www.metroshoes.com.pk/cdn/shop/collections/metro_new.jpg?v=1732257609">
+<p>Women Casual Footwear</p>
+<p class="price">Rs 4,850</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpC8dDtqPKD0aQdwNLKU-6mCc7HQIvxEhYzg&s">
+<p>Premium Women Leather</p>
+<p class="price">Rs 6,950</p>
+</div>
+
+<div class="card">
+<img src="https://5.imimg.com/data5/ECOM/Default/2022/5/SX/QH/HD/58658495/1593761472751-13-19-a2a1997-originnm80prcnt-500x500.jpg">
+<p>Comfort Women Walkers</p>
+<p class="price">Rs 3,950</p>
+</div>
+
+<div class="card">
+<img src="https://5.imimg.com/data5/IX/HW/MY-11671834/metro-36-4908-grey-sports-sneakers-500x500.png">
+<p>Modern Women Sneakers</p>
+<p class="price">Rs 5,350</p>
+</div>
+
+<div class="card">
+<img src="https://admin.easydoor.pk/uploads/products/599/Metro10900474.jpg">
+<p>Daily Wear Sandals</p>
+<p class="price">Rs 3,750</p>
+</div>
+
+<div class="card">
+<img src="https://assets.myntassets.com/w_200,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2025/DECEMBER/26/rhn54YSK_e3492ff9fe0e464b9c014e5ebab63c2c.jpg">
+<p>Urban Women Style</p>
+<p class="price">Rs 4,950</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh_pgfmEmTsu8ZZEIeJYF-9GWyCxZO4JUKJg&s">
+<p>Soft Women Slippers</p>
+<p class="price">Rs 5,250</p>
+</div>
+
+<div class="card">
+<img src="https://images-na.ssl-images-amazon.com/images/I/41wSztyxL5L.jpg">
+<p>Soft Sole Flats</p>
+<p class="price">Rs 3,950</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSF7Q79zDEcMQYre8HY_pknvwYE3gKUKX8oA&s">
+<p>Women Casual Sandals</p>
+<p class="price">Rs 4,950</p>
+</div>
+
+<div class="card">
+<img src="https://metrocollectionshoes.com/cdn/shop/files/79_590d1079-c66d-4786-afbd-5315943a461a.jpg?v=1771589974&width=600">
+<p>Elegant Women Formal</p>
+<p class="price">Rs 6,250</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUFXpX_nIHLOhi79Rv4V6sKMLXLYG5hHowrQ&s">
+<p>Classic Women Chappal</p>
+<p class="price">Rs 5,650</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQYSYMswq4lKEsw7qReVWb8J0npzqNhmYt_Q&s">
+<p>Everyday Women Sneakers</p>
+<p class="price">Rs 4,250</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pJzMHBU5YWrM5TO8MuAWdLmmGJ2dgFly6g&s">
+<p>Flex Women Sandals</p>
+<p class="price">Rs 4,550</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFudl1brpbdAgxvPIiOmNcM0NtCpvQqMsG4w&s">
+<p>Grip Sole Flats</p>
+<p class="price">Rs 4,750</p>
+</div>
+
+<div class="card">
+<img src="https://pk-live-21.slatic.net/kf/Se1f6f5d4d8654228bced3300be5e83c4f.jpg">
+<p>Women Casual Slippers</p>
+<p class="price">Rs 5,350</p>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<div class="footer-title">Can we help you?</div>
+<p>Email: customercare@borjan.com</p>
+<p>Contact: +92 300 0000000</p>
+</div>
+
+<div>
+<div class="footer-title">Categories</div>
+<p>Men</p>
+<p>Women</p>
+<p>Kids</p>
+</div>
+
+<div>
+<div class="footer-title">Information</div>
+<p>About Us</p>
+<p>Shipping</p>
+<p>Returns</p>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>

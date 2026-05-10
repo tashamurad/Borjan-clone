@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Men Footwear</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+/* TOP BAR */
+.topbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background: #d9d9d9;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+    gap: 10px;
+}
+
+/* LOGO */
+.logo img {
+    height: 100px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* RIGHT SECTION */
+.right-section {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 12px;
+}
+
+/* SEARCH */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.search-box i {
+    font-size: 14px;
+    color: #555;
+    margin-left: 5px;
+}
+
+/* CART */
+.cart {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* HEADING */
+.heading {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+/* PRODUCTS GRID (RESPONSIVE FIX) */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 50px;
+}
+
+/* PRODUCT CARD */
+.card {
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: #fff;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #fff;
+    padding: 40px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.footer-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 30px;
+    }
+
+    .heading {
+        font-size: 32px;
+    }
+
+    .search-box {
+        width: 160px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 26px;
+    }
+
+    .search-box {
+        width: 130px;
+    }
+
+    .topbar {
+        padding: 0 10px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .search-box {
+        display: none; /* mobile clean look */
+    }
+
+    .heading {
+        font-size: 22px;
+    }
+
+    .cart {
+        font-size: 18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="logo">
+        <img src="images/borjan-logo.png">
+    </div>
+
+    <div class="right-section">
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <i class="fa fa-search"></i>
+        </div>
+
+        <div class="cart">
+            <i class="fa fa-shopping-bag"></i>
+        </div>
+    </div>
+</div>
+
+<!-- HEADING -->
+<div class="heading">KIDS FOOTWEAR</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <!-- (ALL YOUR CARDS SAME AS YOU SENT – NOT REMOVED ANYTHING) -->
+
+    <div class="card">
+        <img src="https://www.waseeh.com/cdn/shop/collections/74980dccf59ed9de8217c422ea567978.jpg?v=1683189890">
+        <p>Kids Running Sneakers</p>
+        <p class="price">Rs 2,499</p>
+    </div>
+
+    <div class="card"> <img src="https://hipkids.pk/cdn/shop/files/15_75caa6ce-125a-46ab-8d3e-25aa5f722cf4.webp?v=1775547627&width=600"> <p>Kids Casual Flats</p> <p class="price">Rs 1,899</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdg0qT6Y824iHvJYqgA8HHhr15NVUap6DknQ&s"> <p>Kids Party Heels</p> <p class="price">Rs 3,499</p> </div> <div class="card"> <img src="https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/08/7760152/1.jpg?5820"> <p>Kids Block Sandals</p> <p class="price">Rs 2,850</p> </div> <div class="card"> <img src="https://footwearmenders.com/cdn/shop/files/kidssandal.png?v=1773930602&width=1100"> <p>Kids Stylish Footwear</p> <p class="price">Rs 2,299</p> </div> <div class="card"> <img src="https://footwearmenders.com/cdn/shop/files/IMG_7343-Photoroom.jpg?v=1735719692"> <p>Kids Slip-On Shoes</p> <p class="price">Rs 1,999</p> </div> <div class="card"> <img src="https://zubaidas.com/cdn/shop/files/5310796-1_4c4d05d2-f9f0-4e5f-8a90-38d762fd5128.jpg?v=1746776650"> <p>Kids Loafers</p> <p class="price">Rs 2,750</p> </div> <div class="card"> <img src="https://5.imimg.com/data5/SELLER/Default/2024/5/421073233/ZS/LW/TI/180923124/kids-footwear.png"> <p>Kids Comfort Shoes</p> <p class="price">Rs 2,150</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcNYEeUb2wmZamJTKXA0gv8ju5Y39lJ9-j6g&s"> <p>Kids High Sneakers</p> <p class="price">Rs 3,250</p> </div> <div class="card"> <img src="https://img.drz.lazcdn.com/static/pk/p/59498a24d4ed618012d60115d6e722bd.jpg_720x720q80.jpg"> <p>Kids Soft Slippers</p> <p class="price">Rs 2,300</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0BPqDs-L68Z_v4o0B99J59ldaUb0gFvNnvg&s"> <p>Kids Walk Flats</p> <p class="price">Rs 1,950</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBXX7bfK3c4mre3mb5k7nIy-TrNmlUhD0Gw&s"> <p>Kids Winter Boots</p> <p class="price">Rs 4,200</p> </div> <div class="card"> <img src="https://stylo.pk/cdn/shop/files/KD590715_8b01c49a-b02d-45e1-853a-6fcdf5912651_600x.jpg?v=1772615735"> <p>Kids Party Sandals</p> <p class="price">Rs 2,950</p> </div> <div class="card"> <img src="https://relaxofootwear.com/cdn/shop/files/SF0519K-BGBG-2.jpg?v=1750097687&width=1500"> <p>Kids Casual Sandals</p> <p class="price">Rs 2,450</p> </div> <div class="card"> <img src="https://img.kwcdn.com/product/fancy/486b8d16-3430-4de2-a3b0-9481993fdc81.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp"> <p>Kids Lightweight Sandals</p> <p class="price">Rs 2,100</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu-2xEmqd1Ozr3U0Bp5TpSDZNYOgMmkuH_Yw&s"> <p>Kids Canvas Shoes</p> <p class="price">Rs 1,850</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREv9LZ_n6a7kKc8rpDXT2MekooqmhEdFMLtg&s"> <p>Kids Fashion Sandals</p> <p class="price">Rs 2,750</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLevNyCBm8awGxQqoJfB0YGvuSSw1dzPSqw&s"> <p>Kids Black Sandals</p> <p class="price">Rs 2,550</p> </div> <div class="card"> <img src="https://www.borjan.com.pk/cdn/shop/files/2_0341001f-48e4-4100-a736-bf85d926854b.png?v=1772600491&width=533"> <p>Kids Casual Footwear</p> <p class="price">Rs 2,850</p> </div> <div class="card"> <img src="https://www.crazytoes.in/cdn/shop/files/WhatsAppImage2024-11-11at1.53.38PM.jpg?v=1731940330"> <p>Kids Premium Shoes</p> <p class="price">Rs 3,950</p> </div> <div class="card"> <img src="https://media.very.ie/i/littlewoodsireland/WKRTI_SQ1_0000000063_PINK_SLs"> <p>Kids Comfort Walkers</p> <p class="price">Rs 2,250</p> </div> <div class="card"> <img src="https://www.cliveshoes.com/cdn/shop/files/DSC_5905_50a046bf-e5d1-4b93-9a51-e2a04eac928a.jpg?v=1770977902&width=1000"> <p>Kids Modern Sneakers</p> <p class="price">Rs 3,150</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sKm2knU9Ej6ztkjb2PN-hVAFT8trs-kqTg&s"> <p>Kids Daily Sandals</p> <p class="price">Rs 2,050</p> </div> <div class="card"> <img src="https://www.borjan.com.pk/cdn/shop/files/2_3d66f008-e0f6-4ff9-a726-20026f98efa3.jpg?v=1772188098&width=533"> <p>Kids Urban Style</p> <p class="price">Rs 2,950</p> </div> <div class="card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh_pgfmEmTsu8ZZEIeJYF-9GWyCxZO4JUKJg&s"> <p>Kids Soft Slippers</p> <p class="price">Rs 2,650</p> </div> <div class="card"> <img src="https://www.borjan.com.pk/cdn/shop/files/1_d1e75886-5767-4682-86cb-c408a4cea801.png?v=1771330755&width=533"> <p>Kids Soft Flats</p> <p class="price">Rs 2,150</p> </div> <div class="card"> <img src="https://5.imimg.com/data5/SELLER/Default/2025/12/565577058/DA/HG/QW/148684965/kids-footwear-500x500.jpeg"> <p>Kids Casual Sandals</p> <p class="price">Rs 2,750</p> </div> <div class="card"> <img src="https://media.very.ie/i/littlewoodsireland/WNMOX_SQ1_0000000067_CREAM_SLs"> <p>Kids Elegant Party Wear</p> <p class="price">Rs 3,450</p> </div> <div class="card"> <img src="https://www.borjan.com.pk/cdn/shop/files/1_f3f415e7-d1a9-4cf7-8542-669ba1defb62.jpg?v=1769670973&width=533"> <p>Kids Classic Chappal</p> <p class="price">Rs 2,850</p> </div> <div class="card"> <img src="https://cdn.shoplightspeed.com/shops/603602/files/17552161/650x750x2/glerups-kids-shoes-leather-sole-denim.jpg"> <p>Kids Everyday Sneakers</p> <p class="price">Rs 2,450</p> </div> <div class="card"> <img src="https://babyplanet.pk/cdn/shop/files/B187001195430000_72a9173c-6e77-4fa9-a7ce-76a1581ce6fc.png?v=1777732833&width=600"> <p>Kids Flex Sandals</p> <p class="price">Rs 2,350</p> </div> <div class="card"> <img src="https://ae01.alicdn.com/kf/Sa62e14e77253475c89cc728ddaedf555r.jpeg"> <p>Kids Comfort Shoes</p> <p class="price">Rs 2,550</p> </div> <div class="card"> <img src="https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw533cbd45/productimages/CS26X08H.jpg?sw=320"> <p>Kids Coozy Shoes</p> <p class="price">Rs 2,950</p> </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <div class="footer-title">Can we help you?</div>
+            <p>Email: customercare@borjan.com</p>
+            <p>Contact: +92 300 0000000</p>
+        </div>
+
+        <div>
+            <div class="footer-title">Categories</div>
+            <p>Men</p>
+            <p>Women</p>
+            <p>Kids</p>
+        </div>
+
+        <div>
+            <div class="footer-title">Information</div>
+            <p>About Us</p>
+            <p>Shipping</p>
+            <p>Returns</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
